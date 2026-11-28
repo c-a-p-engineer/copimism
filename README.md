@@ -53,6 +53,8 @@
 | [AI に考えさせろ！作らせろ！](https://techbookfest.org/product/9kNDbFSZF72V8SfTVcjEVW) | 19 | 2025-11-15 | 62 | 未確認 |
 | [兄が失踪しまして](https://techbookfest.org/product/vVweBPpfUhP4sHban1qe8a) | 16 | 2024-05-25 | 30 | 未確認 |
 
+**関連商品（2026-11-28、著者提供リンク）**：[AIハーネスもAIに丸投げ！ RAW版](https://techbookfest.org/product/34yP4MiyNS2XAmvv52MRi0?productVariantID=jbuArQViZm7wPbZUZ4GEDu)。サークル一覧掲載・販売状況は未確認のため、上記の掲載確認済み11冊には加えていません。
+
 **注意**：この表の開催開始日は**書籍自体の発行日ではありません**。各商品ページに正式な発行日の明記を確認できなかったため、発行日は未確認としています。奥付等で日付を確認でき次第追記します。技術書典21は2026年11月21日開始予定です。
 
 - 画像・書籍情報：各作品の技術書典商品ページ
